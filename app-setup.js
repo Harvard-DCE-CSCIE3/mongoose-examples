@@ -45,7 +45,7 @@ const saves = chars.map((c, i)=>{
     */
     Promise.all(saves).then(async ()=>{
       try{
-        let characters = await Character.find({story: /Ghastly/i});
+        let characters = await Character.find({});
         console.log(`found characters! ${characters}`);
       }catch(err){
         console.log(`error finding character${err}`);
